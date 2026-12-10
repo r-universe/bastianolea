@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/bastianolea/bastianolea.r-universe.dev
 	branch = HEAD
+[submodule "lematizador"]
+	path = lematizador
+	url = https://github.com/bastianolea/lematizador
 [submodule "poblador"]
 	path = poblador
 	url = https://github.com/bastianolea/poblador
